@@ -18,7 +18,7 @@
 
 - Optimizing RandomX's AArch64 JIT compiler (`armrx`) - chasing down branch mispredictions and closing an instruction-count gap against XMRig
 - Building **Salca**, a from-scratch C++/OpenGL isometric action slasher roguelike
-- Studying Management Information Systems @ Erciyes University, with coursework spanning strategic management, data analysis, and ML
+- Pursuing a Master's in Management Information Systems @ Erciyes University, with coursework spanning strategic management, data analysis, and ML
 
 ### 🔩 Also known for
 
@@ -73,4 +73,4 @@
 
 ---
 
-<p align="center"><i>Always down to talk JIT compilers, board-level repair, or roguelike architecture - open an issue or PR anytime.</i></p>
+<p align="center"><i>Always down to talk - open an issue or PR anytime.</i></p>
