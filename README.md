@@ -16,8 +16,8 @@
 
 ### ⚡ Currently
 
-- Optimizing RandomX's AArch64 JIT compiler (`armrx`) - chasing down branch mispredictions and closing an instruction-count gap against XMRig
-- Building **Salca**, a from-scratch C++/OpenGL isometric action slasher roguelike
+- Building **Yagent**, a local-first AI agent in Go - own agent loop, memory, skills, codebase index and TUI (Ollama/llama.cpp by default, opt-in cloud APIs)
+- Building **Salca** (in progress), a from-scratch C++/OpenGL isometric action slasher roguelike
 - Pursuing a Master's in Management Information Systems @ Erciyes University, with coursework spanning strategic management, data analysis, and ML
 
 ### 🔩 Also known for
@@ -42,34 +42,19 @@
 <p align="left">
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=flat-square&logo=assemblyscript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Assembly-6E4C13?style=flat-square&logo=arm&logoColor=white"/>
   <img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white"/>
   <img src="https://img.shields.io/badge/Systemd-006699?style=flat-square&logo=systemd&logoColor=white"/>
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberry-pi&logoColor=white"/>
 </p>
 
-### 📌 Pinned work
-
-<p align="left">
-  <a href="https://github.com/Mechres/Price-Predict"><img align="top" src="https://github-stats-extended.vercel.app/api/pin/?username=Mechres&repo=Price-Predict&theme=default" /></a>
-  <a href="https://github.com/Mechres/song-recommender"><img align="top" src="https://github-stats-extended.vercel.app/api/pin/?username=Mechres&repo=song-recommender&theme=default" /></a>
-  <br/>
-  <a href="https://github.com/Mechres/text-summarize"><img align="top" src="https://github-stats-extended.vercel.app/api/pin/?username=Mechres&repo=text-summarize&theme=default" /></a>
-  <a href="https://github.com/Mechres/YouSpoPls"><img align="top" src="https://github-stats-extended.vercel.app/api/pin/?username=Mechres&repo=YouSpoPls&theme=default" /></a>
-</p>
-
-### 📊 Stats
-
-<p align="left">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Mechres&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mechres&layout=compact&theme=default&hide_border=true" />
-</p>
 
 ---
 
