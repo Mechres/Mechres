@@ -9,16 +9,27 @@
   <a href="https://linkedin.com/in/myagizylgn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://kaggle.com/mrcexs"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
   <a href="https://mechres.dev"><img src="https://img.shields.io/badge/Website-mechres.dev-000000?style=for-the-badge&logo=todoist&logoColor=white"/></a>
-  <a href="mailto:myagizylgn@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 ---
 
 ### ⚡ Currently
 
-- Building **Yagent**, a local-first AI agent in Go - own agent loop, memory, skills, codebase index and TUI (Ollama/llama.cpp by default, opt-in cloud APIs)
-- Building **Salca** (in progress), a from-scratch C++/OpenGL isometric action slasher roguelike
-- Pursuing a Master's in Management Information Systems @ Erciyes University, with coursework spanning strategic management, data analysis, and ML
+- Building **[Ocak](https://github.com/Mechres/ocak)**, an LLM inference engine and OpenAI/Anthropic-compatible server written from scratch in Rust, with its own Vulkan compute kernels (optional HIP backend) for consumer AMD GPUs
+- Building **[Yagent](https://github.com/Mechres/Yagent)**, a local-first AI agent in Go - own agent loop, memory, skills, codebase index and TUI (Ollama/llama.cpp by default, opt-in cloud APIs)
+- Porting mainline Linux and Alpine/postmarketOS to old phones and tablets that were never meant to run it
+- Pursuing a Master's in Management Information Systems @ Erciyes University
+
+### 📌 Featured projects
+
+| Project | What it is |
+|---|---|
+| [**ocak**](https://github.com/Mechres/ocak) | Rust + Vulkan/HIP LLM engine: GGUF models, speculative decoding, long contexts, vision input |
+| [**xiaomi-mi8-dipper**](https://github.com/Mechres/xiaomi-mi8-dipper) | Mainline Linux on the Xiaomi Mi 8 (SDM845): display, touch, Adreno 630 GPU, audio, Bluetooth, USB SSH - written without a UART |
+| [**agora**](https://github.com/Mechres/agora) | C++20/Qt6 desktop studio where multiple local LLMs debate and write code in a sandbox |
+| [**exper-easypad8-t8e-linux**](https://github.com/Mechres/exper-easypad8-t8e-linux) | Mainline Linux 7.2 + Alpine on an Allwinner A31s tablet, booting from microSD |
+| [**general-mobile-gm8-alpine**](https://github.com/Mechres/general-mobile-gm8-alpine) / [**vestel-venus-55x-alpine**](https://github.com/Mechres/vestel-venus-55x-alpine) | Screenless Snapdragon boards turned into headless Alpine nodes |
+| [**HW2181_Preo_Drone**](https://github.com/Mechres/HW2181_Preo_Drone) | Reverse engineering of a Cortex-M0 drone firmware: radio protocol, flight logic, SWD tooling |
 
 ### 🔩 Also known for
 
@@ -42,11 +53,13 @@
 <p align="left">
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Assembly-6E4C13?style=flat-square&logo=arm&logoColor=white"/>
